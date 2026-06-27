@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="./styling.css" />
+  </head>
+  <body>
+    <h1>Task Manager</h1>
+    <div>
+      <div class="header-box">
+        <form>
+          <input
+            class="user-task-input"
+            type="text"
+            placeholder="Type your task here..."
+          />
+          <button class="clear" onclick="clearAlltask()"><span class="material-icons my-icon"> delete </span></button>
+        </form>
+        <icon></icon>
+        <button class="addingtask button-5" onclick="adding()">Add task</button>
+      </div>
+      <div class="list-container"></div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
